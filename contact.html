@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Form</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+form{
+background:white;
+padding:40px;
+border-radius:12px;
+width:350px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form id="myForm">
+<h2>Contact Form</h2>
+
+<input type="text" placeholder="Name" required>
+
+<input type="number" placeholder="Age" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="tel" placeholder="Emergency Contact Number" required>
+
+<input type="text" placeholder="Country" required>
+
+<input type="text" placeholder="State" required>
+
+<input type="text" placeholder="Local Address" required>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<a href="https://wa.me/7651882807?text=Hello%20I%20am%20interested" target="_blank">
+  <button>Contact me on WhatsApp</button>
+</a>
+
+<script>
+
+document.getElementById("myForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+if(this.checkValidity()){
+
+window.location.href="Sumbit.html";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Intro to Apna Bhartiya Sanatan Party</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+    body{
+margin:0;
+font-family:Arial;
+color:dimgrey;
+}
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+background:linear-gradient(135deg,#ff6a00,#ffb347);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+body{
+  margin:0;
+  height:100vh;
+  background:#0a0a0a;
+  font-family:Arial;
+  overflow:hidden;
+}
+
+/* animation */
+
+@keyframes move{
+  0%{
+    transform:translate(0,0) scale(1);
+  }
+  100%{
+    transform:translate(-200px,150px) scale(1.3);
+  }
+}
+
+/* text */
+
+.title{
+  position:absolute;
+  top:40%;
+  width:100%;
+  text-align:center;
+  font-size:60px;
+  color:white;
+  text-shadow:0 0 20px cyan;
+}
+/* TYPING ANIMATION */
+
+.typing{
+width:0;
+overflow:hidden;
+white-space:nowrap;
+border-right:3px solid white;
+font-size:40px;
+animation:typing 4s steps(40,end) forwards, blink 0.7s infinite;
+}
+
+/* ANIMATION */
+
+@keyframes typing{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#ff6a00;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+body{
+height:100vh;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+color:white;
+
+/* Gradient colors */
+background: linear-gradient(270deg, #ff6a00, #ff00cc, #00ffff, #2563eb);
+
+/* Big background for movement */
+background-size: 800% 800%;
+
+/* Animation */
+animation: gradientMove 10s ease infinite;
+}
+
+/* Animation keyframes */
+@keyframes gradientMove {
+0%{
+background-position:0% 50%;
+}
+50%{
+background-position:100% 50%;
+}
+100%{
+background-position:0% 50%;
+}
+}
+
+.title{
+font-size:40px;
+}
+.spotlight{
+height:200px;
+width:400px;
+background:#111;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+overflow:hidden;
+}
+
+.spotlight::before{
+content:"";
+position:absolute;
+width:200px;
+height:200px;
+background:radial-gradient(circle, rgba(255,255,255,0.4), transparent);
+pointer-events:none;
+}
+.floating{
+font-size:50px;
+text-shadow:
+2px 2px 0 #000,
+4px 4px 0 #000,
+6px 6px 10px rgba(0,0,0,0.5);
+animation:float 3s ease-in-out infinite;
+}
+body{
+background:#0f172a;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+}
+.magnetic-btn{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:#00ffff;
+color:#000;
+cursor:pointer;
+transition:transform 0.2s ease;
+box-shadow:0 0 15px #00ffff;
+}
+/* FLOAT ANIMATION */
+/* BUTTON */
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#ff6a00;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+</style>
+<section class="hero">
+<h1 class="typing">Hey, Welcome to Apna Bhartiya Sanatan Party</h1>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoJyKVMNfbDIAUdleGljP62YGEZwHRSGeRyg&s">
+<p>Culture • Unity • National Development</p>
+<h2>More about us.</h2>
+<p>This party is regarding to chunav. If you want to be member of this party then click on "Learn more" to know more about us.</p>
+
+<a href="learn more.html" class="btn">Learn More</a>
+</section>
+
+</body>
+</html>
